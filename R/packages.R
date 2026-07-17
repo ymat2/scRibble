@@ -5,6 +5,7 @@ pkgs = c(
   "BiocManager",
   "biomaRt",
   "clusterProfiler",
+  "detectRUNS",
   "ggbiplot",
   "ggpubr",
   "ggtree",
