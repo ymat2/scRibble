@@ -2,6 +2,7 @@ install.packages("pak")
 
 pkgs = c(
   "devtools",
+  "bench",
   "BiocManager",
   "biomaRt",
   "clusterProfiler",
@@ -19,6 +20,7 @@ pkgs = c(
   "org.Mm.eg.db",
   "patchwork",
   "phytools",
+  "rextendr",
   "Rcpp",
   "seewave",
   "systemfonts",
