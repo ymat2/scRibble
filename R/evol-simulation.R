@@ -2,7 +2,6 @@ library(conflicted)
 library(tidyverse)
 library(phytools)
 library(ggtree)
-library(gganimate)
 
 
 simTrait = function(i, g, sigma) {
@@ -54,8 +53,6 @@ p = ggplot(sample_data) +
   labs(x = "Generation", y = "Trait value", color = expression(sigma)) +
   theme_bw(base_size = 20)
 p
-
-p_anime = p + gganimate::transition_reveal(along = rep)
 
 
 ## along tree

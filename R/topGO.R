@@ -1,5 +1,5 @@
 if (!require("BiocManager", quietly = TRUE)) install.packages("BiocManager")
-
+if (!require("topGO", quietly = TRUE)) install.packages("topGO")
 BiocManager::install("topGO")
 BiocManager::install("org.Hs.eg.db")
 
