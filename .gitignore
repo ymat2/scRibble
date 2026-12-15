@@ -1,5 +1,5 @@
 images/*
-tmp/*
+draft/*
 *.Rproj
 *.Rproj.user
 .Rhistory

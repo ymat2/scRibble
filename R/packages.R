@@ -1,4 +1,5 @@
 install.packages("pak")
+pak::pak_update()
 
 pkgs = c(
   "devtools",
